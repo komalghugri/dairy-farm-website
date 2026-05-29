@@ -1,0 +1,60 @@
+═══════════════════════════════════════════════════════════════
+        EASIEST SOLUTION: GITHUB PAGES (100% FREE)
+═══════════════════════════════════════════════════════════════
+
+Since Vercel's upload interface is confusing, let's use GitHub Pages.
+It's easier and definitely works!
+
+STEP-BY-STEP INSTRUCTIONS:
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Create GitHub Account (if you don't have one)
+   → Go to: https://github.com/join
+   → Enter email, password, username
+   → Verify email
+   → FREE forever!
+
+STEP 2: Create New Repository
+   → Go to: https://github.com/new
+   → Repository name: dairy-farm-website
+   → Keep it Public (required for free hosting)
+   → DON'T check "Add README"
+   → Click "Create repository"
+
+STEP 3: Upload Your Files
+   → You'll see "uploading an existing file" link
+   → Click it
+   → Drag ALL files from C:\dairy-farm-deploy
+   → Or click "choose your files" and select all
+   → Scroll down, click "Commit changes"
+
+STEP 4: Enable GitHub Pages
+   → Go to Settings (top menu)
+   → Scroll to "Pages" in left sidebar
+   → Under "Source", select "main" branch
+   → Click "Save"
+   → Wait 1-2 minutes
+
+STEP 5: Get Your URL
+   → Your site will be live at:
+     https://yourusername.github.io/dairy-farm-website/
+
+DONE! 🎉
+
+═══════════════════════════════════════════════════════════════
+
+BENEFITS:
+✅ 100% Free forever
+✅ Easy file upload (drag and drop)
+✅ Easy to update (just upload new files)
+✅ No credit card needed
+✅ Professional domain (.github.io)
+✅ Fast CDN
+
+═══════════════════════════════════════════════════════════════
+
+UPDATING YOUR SITE LATER:
+Just go to your repository, upload new files, and they automatically 
+update on your live site within 1-2 minutes!
+
+═══════════════════════════════════════════════════════════════

@@ -1,0 +1,75 @@
+═══════════════════════════════════════════════════════════════
+              HOW TO UPLOAD YOUR WEBSITE TO NETLIFY
+═══════════════════════════════════════════════════════════════
+
+⚠️  IMPORTANT: Upload ALL Files Together!
+
+You need to upload ALL 13 files at once, not just index.html!
+
+══════════════════════════════════════════════════════════════
+
+WHY?
+Your HTML file references images like:
+  <img src="cow-shed-1-1024x680.webp">
+  
+If you only upload index.html, the browser tries to load:
+  https://your-site.netlify.app/cow-shed-1-1024x680.webp
+  
+But that file doesn't exist on Netlify because you didn't upload it!
+Result: Broken images ❌
+
+══════════════════════════════════════════════════════════════
+
+CORRECT WAY TO DEPLOY:
+
+STEP 1: Open File Explorer
+   Go to: C:\dairy-farm-deploy
+
+STEP 2: Select ALL Files
+   Press Ctrl + A
+   OR Click first file, hold Shift, click last file
+   
+   You should see ALL 13 files selected:
+   ✓ index.html
+   ✓ 240_F_1931863510_M866EhDDmCnNRTXJjwhTB4L6ymEHta0p.jpg
+   ✓ 240_F_2019741315_ZH1ApyeWi3CU8KL9TVXUy5pzGNoYaeQr.jpg
+   ✓ 240_F_515176600_mYpUxdFleyI4cH1bHRJug8cjPeakucgz.jpg
+   ✓ cow-shed-1-1024x680.webp
+   ✓ images (1).jpg
+   ✓ images (2).jpg
+   ✓ images.jpg
+   ✓ pexels-manish-meena-1391970-31335775.jpg
+   ✓ premium_photo-1682129071833-65eed17bcf11.avif
+   ✓ netlify.toml
+   ✓ script.js
+   ✓ styles.css
+
+STEP 3: Drag ALL Selected Files
+   Drag them ALL together to Netlify drop zone
+   
+STEP 4: Wait for Upload
+   Takes 20-30 seconds because of image sizes
+   
+STEP 5: Open Site & Refresh
+   Hard refresh: Ctrl + Shift + R
+
+══════════════════════════════════════════════════════════════
+
+ALTERNATIVE: Drag the Entire Folder
+
+Instead of selecting files, you can:
+1. Go to C:\ in File Explorer
+2. Find the "dairy-farm-deploy" folder
+3. Drag the ENTIRE FOLDER to Netlify
+
+This uploads everything inside automatically!
+
+══════════════════════════════════════════════════════════════
+
+RESULT: 
+✅ Website with beautiful styling
+✅ All images showing properly
+✅ Updated contact information
+✅ Everything works!
+
+═══════════════════════════════════════════════════════════════
